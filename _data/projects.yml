@@ -4,9 +4,9 @@
   status: 진행 중
   active: true
   description: >-
-    DQN, A2C, PPO를 직접 구현하고, 학습과 평가를 하나의 공통 프레임워크로 통일해
-    같은 조건에서 성능을 비교합니다. 라이브러리처럼 불러 쓸 수 있게 패키지로 정리하는 중입니다.
-  stack: PyTorch · DQN · A2C · PPO
+    Physical AI학습을 위해 연속 행동공간에서도 작동하도록 개선할 예정입니다.
+    또한 SAC, TD3와 같은 알고리즘도 추가할 예정입니다.
+  stack: PyTorch
   url: https://github.com/jihoAi/evalrl
 
 - name: Physical AI 학습 로그
