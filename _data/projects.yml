@@ -10,10 +10,10 @@
   url: https://github.com/jihoAi/evalrl
 
 - name: Physical AI 학습 로그
-  status: 계획
-  active: false
+  status: 진행 중
+  active: true
   description: >-
     이론과 Colab 실습으로 기초를 쌓은 뒤 시뮬레이션 실습으로 넘어가는 단계별 공부 기록입니다.
-    조작(manipulation), 보행(locomotion), 자율주행·드론을 두루 다룹니다.
+    현재는 Modern Robotics 교재를 활용하여 이론 공부를 하고 있습니다.
   stack: Simulation · Robotics · RL
   url:
